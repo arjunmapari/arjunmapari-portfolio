@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arjun Mapari — Software Developer &amp; Generative AI Explorer</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of Arjun Mapari — Computer Engineering student from Maharashtra, India exploring software development, Generative AI, and multi-agent systems."
+    />
+    <meta
+      name="keywords"
+      content="Arjun Mapari, Software Developer, Generative AI, Multi-Agent Systems, React, TypeScript, Java, Python, Computer Engineering, Portfolio"
+    />
+    <meta name="author" content="Arjun Mapari" />
+    <meta name="theme-color" content="#05070D" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Arjun Mapari — Software Developer &amp; Generative AI Explorer" />
+    <meta
+      property="og:description"
+      content="Turning Ideas Into Intelligent Real-World Solutions. Explore projects, skills, education, and GitHub activity."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Arjun Mapari Portfolio" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Arjun Mapari — Software Developer &amp; Generative AI Explorer" />
+    <meta
+      name="twitter:description"
+      content="Turning Ideas Into Intelligent Real-World Solutions. Computer Engineering student building practical software and AI-powered systems."
+    />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Person) — accurate facts only -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Arjun Mapari",
+        "jobTitle": "Aspiring Software Developer | Generative AI Explorer",
+        "description": "Computer Engineering student from Maharashtra, India focused on software development, automation, and Generative AI.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "MIT Polytechnic, Rotegaon, Vaijapur, Chhatrapati Sambhajinagar"
+        },
+        "sameAs": [
+          "https://github.com/arjunmapari",
+          "https://www.linkedin.com/in/arjun-mapari-a0475b3b3/"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('arjun-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.classList.remove('dark', 'light');
+          document.documentElement.classList.add(theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

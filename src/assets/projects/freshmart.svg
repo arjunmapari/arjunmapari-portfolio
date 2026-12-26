@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="fm-glow" cx="45%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#060A14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fm-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.72" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="#060A14" />
+  <rect width="800" height="450" fill="url(#fm-glow)" />
+
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800" />
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+
+  <!-- Main Freshmart Storefront Frame -->
+  <g transform="translate(76 54)">
+    <rect width="648" height="342" rx="24" fill="#0B1120" fill-opacity="0.94" stroke="url(#fm-border)" stroke-width="1.5" />
+
+    <!-- Top Nav -->
+    <rect x="28" y="22" width="110" height="12" rx="6" fill="#34D399" fill-opacity="0.9" />
+    <rect x="200" y="18" width="220" height="22" rx="11" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.2" />
+    <rect x="536" y="18" width="84" height="24" rx="12" fill="#10B981" fill-opacity="0.22" stroke="#10B981" stroke-opacity="0.6" />
+
+    <!-- Product Cards Grid (Left 2x2) -->
+    <g transform="translate(28 64)">
+      <rect width="174" height="118" rx="16" fill="#0F172A" stroke="#10B981" stroke-opacity="0.38" />
+      <circle cx="87" cy="44" r="24" fill="#10B981" fill-opacity="0.2" />
+      <circle cx="87" cy="46" r="14" fill="#34D399" fill-opacity="0.75" />
+      <path d="M87 28C92 22 98 22 100 26C96 30 91 31 87 28Z" fill="#6EE7B7" />
+      <rect x="18" y="80" width="84" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.85" />
+      <rect x="18" y="95" width="44" height="8" rx="4" fill="#22D3EE" fill-opacity="0.8" />
+      <circle cx="146" cy="94" r="11" fill="#10B981" fill-opacity="0.3" />
+      <path d="M142 94H150M146 90V98" stroke="#6EE7B7" stroke-width="1.6" stroke-linecap="round" />
+
+      <rect x="190" width="174" height="118" rx="16" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.35" />
+      <circle cx="277" cy="44" r="24" fill="#F59E0B" fill-opacity="0.16" />
+      <circle cx="277" cy="45" r="14" fill="#FBBF24" fill-opacity="0.75" />
+      <rect x="208" y="80" width="88" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.85" />
+      <rect x="208" y="95" width="42" height="8" rx="4" fill="#22D3EE" fill-opacity="0.8" />
+      <circle cx="336" cy="94" r="11" fill="#6366F1" fill-opacity="0.32" />
+      <path d="M332 94H340M336 90V98" stroke="#A5B4FC" stroke-width="1.6" stroke-linecap="round" />
+
+      <rect y="132" width="174" height="118" rx="16" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.3" />
+      <circle cx="87" cy="176" r="24" fill="#8B5CF6" fill-opacity="0.18" />
+      <circle cx="80" cy="176" r="9" fill="#A78BFA" fill-opacity="0.8" />
+      <circle cx="94" cy="176" r="9" fill="#C4B5FD" fill-opacity="0.7" />
+      <rect x="18" y="212" width="76" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.85" />
+      <rect x="18" y="227" width="48" height="8" rx="4" fill="#34D399" fill-opacity="0.8" />
+
+      <rect x="190" y="132" width="174" height="118" rx="16" fill="#0F172A" stroke="#94A3B8" stroke-opacity="0.22" />
+      <circle cx="277" cy="176" r="24" fill="#22D3EE" fill-opacity="0.15" />
+      <rect x="264" y="164" width="26" height="24" rx="8" fill="#22D3EE" fill-opacity="0.55" />
+      <rect x="208" y="212" width="90" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.85" />
+      <rect x="208" y="227" width="42" height="8" rx="4" fill="#34D399" fill-opacity="0.8" />
+    </g>
+
+    <!-- Right Delivery Map + Cart Summary Panel -->
+    <g transform="translate(410 64)">
+      <rect width="210" height="132" rx="16" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.4" />
+      <path d="M22 98C60 88 86 44 128 52C154 57 170 34 188 28" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 5" />
+      <circle cx="26" cy="98" r="6" fill="#10B981" />
+      <circle cx="184" cy="30" r="7" fill="#6366F1" stroke="#22D3EE" stroke-width="2" />
+      <rect x="18" y="16" width="84" height="8" rx="4" fill="#CBD5E1" fill-opacity="0.7" />
+
+      <rect y="146" width="210" height="104" rx="16" fill="#0F172A" stroke="#10B981" stroke-opacity="0.42" />
+      <rect x="18" y="164" width="96" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.9" />
+      <rect x="18" y="180" width="144" height="6" rx="3" fill="#64748B" fill-opacity="0.6" />
+      <rect x="18" y="206" width="174" height="28" rx="10" fill="#10B981" fill-opacity="0.85" />
+    </g>
+  </g>
+</svg>
