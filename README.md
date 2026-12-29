@@ -80,10 +80,10 @@ Set `VITE_CONTACT_ENDPOINT` in your `.env` (or Vercel Environment Variables) to 
 
 See `.env.example` for reference.
 
-## Deploying to GitHub & Vercel
+## Deploying to GitHub & netlify
 
 1. Push the project to a GitHub repository.
-2. Import the repository into [Vercel](https://vercel.com/new).
+2. live demo of the protflio https://arjunmapari.netlify.app/.
 3. Build settings (auto-detected):
    - **Framework Preset:** Vite
    - **Build Command:** `pnpm run build`
